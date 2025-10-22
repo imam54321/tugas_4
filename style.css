@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: maroon;
+    color: white;
+    padding: 20px 30px;
+    
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: wrap;
+
+}
+.card {
+    background-color: red;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    flex-grow: 1;
+}
+.card:hover{
+    background-color: blue;
+}
+
